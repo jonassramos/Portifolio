@@ -69,25 +69,40 @@ nav ul {
   margin-top: 80px;
   display: flex;
   justify-content: center;
-  border-radius: 30%;
+  border-radius: 20%;
   /* border: springgreen 2px solid; */
   background-color:var(--gray-400);
   width: 120px;
-  height: ;
+  padding: 10px;
+
+  
 
   
   strong {
     position: relative;
     top: -5px;
     gap: 15px;
+    color: var(--gray-200);
   }
   img {
     width: 20px;
-    height: 20px;
+    height: 17px;
   }
 }
 
 a{
   text-decoration: none;
-  /* color: inherit; */ 
+  color: inherit; 
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  margin-bottom: 50px;
+
+  img {
+    width: 40px;
+    height: 40px;
+  }
 }
