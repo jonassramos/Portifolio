@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+background-image:url(imagen/Background_Contacts.png);
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+
+
+#imag {
+  margin-top: 150px;
+  margin-bottom: 100px;
+  position: relative;
+  display: flex;
+  /* border: solid 5px red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div img:nth-child(1) {
+  display: block;
+  width: 130px;
+  max-width: 100%;
+  border: 2px solid red;
+  border-radius: 50%;
+
+}
+
+div img:nth-child(2) {
+  position: absolute;
+  bottom: -10px;
+  margin-left: 60px;
+}
+
+main{
+  text-align: center;
+  align-items: center;
+  /* border:solid 5px blue; */
+
+  h2 {
+    color:var(--gray-200)
+  }
+  span {
+    color: var(--red-color)
+  }
+  h1{
+    color:var(--gray-100)
+  }
+  p {
+    color:var(--gray-300)
+  }
+}
+
+nav ul {
+ display: flex;
+ gap: 10px;
+ align-items: center;
+ list-style: none;
+  justify-content: center;
+}
+
+ nav ul li {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  border-radius: 30%;
+  /* border: springgreen 2px solid; */
+  background-color:var(--gray-400);
+  width: 120px;
+  height: ;
+
+  
+  strong {
+    position: relative;
+    top: -5px;
+    gap: 15px;
+  }
+  img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+a{
+  text-decoration: none;
+  /* color: inherit; */ 
+}
