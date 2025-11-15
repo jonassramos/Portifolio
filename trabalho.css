@@ -16,54 +16,70 @@ span{
   justify-content: center;
   h1{
     color: var(--gray-100);
-    margin: 50px 0;
+    padding-bottom: 40px;
   }
   h2 {
     color: var(--red-color);
+    font-family: var(--font-family2);
+    font-size: var(--title-md);
   }
 }
 
-#trabalhos{
-  display: grid;
+body{
+  background-image:url(imagen/Background_Contacts.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+overflow: hidden;
+
+}
+
+#trabalhos {
+  display:grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(3, 1fr);
-  justify-items: center;
+  justify-content: center;
   align-items: center;
-  gap: 10px;
   height: 100%;
-  max-width: 1200px;
+  width: 1100px;
   margin: 0 auto;
   padding: 20px;
-  overflow: hidden;
-  border: 2px solid var(--gray-100);
-  
+  gap: 15px;
+  row-gap: 0px;
 
-  figcaption {
-    position: absolute;
-    bottom: 0;
-    color: var(--gray-100);
-    background-color:var(--gray-400);
-    padding-top: 10px;
-    padding-bottom: 10px;
-  }
-  figure {
-    position: relative;
-    overflow: hidden;
+}
+
+  .caixa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+    height: 280px;
     border-radius: 10px;
+    margin-bottom: 20px;
     background-color: var(--gray-400);
-    padding: 15px;
-    padding-bottom: 20px;
-  
-  }
-  img {
-    border-radius: 10px;
+    img{
+    object-fit: cover;
+    object-position: center;
     width: 100%;
     height: 100%;
-    object-fit: contain;
-    background-color: var(--gray-400);
-    margin: auto;
-  
+    padding-left: 8px;
+    padding-right: 8px; 
+    }
   }
+
+h3 {
+  margin-left: 8px;
+  color: var(--gray-100);
+  margin-top: 10px;
+  padding-bottom: 8px;
+  font-family: var(--font-family2);
+  font-size: var(--title-sm);
+}
+
+p{
+  margin-left: 8px;
+  color: var(--gray-200);
+  font-family: var(--font-family2);
+  font-size: var(--text-sm);
 }
 
 
