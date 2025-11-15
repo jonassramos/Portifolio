@@ -13,11 +13,10 @@ background-repeat: no-repeat;
 
 
 #imag {
-  margin-top: 150px;
+  margin-top: 90px;
   margin-bottom: 100px;
   position: relative;
   display: flex;
-  /* border: solid 5px red; */
   display: flex;
   justify-content: center;
   align-items: center;
