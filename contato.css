@@ -1,0 +1,57 @@
+@import url(ultility.css);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: black;
+}
+
+span {
+  display:grid;
+  position: relative;
+  border: 2px solid red;
+  justify-content: center;
+  align-items: center;
+}
+
+main{
+  display: grid;
+  grid-template-areas: 
+  "a b c"
+  "a b c";
+  gap: 24px;
+  margin: 88px 88px 120px 120px;
+ 
+
+  div{
+    border: 2px solid var(--gray-500);
+  }
+
+  div:nth-child(1) {
+    grid-area: a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    gap: 12px;
+  }
+  div:nth-child(2) {
+    grid-area: b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    gap: 12px;
+  }
+  div:nth-child(3) {
+    grid-area: c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    gap: 12px;
+  }
+}
+
